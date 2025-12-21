@@ -7,7 +7,10 @@ The system compares uploaded images against a stored database and predicts wheth
 This project demonstrates the application of machine learning and computer vision for social good, enabling faster identification and reducing manual search efforts.
 
 ---
-
+---
+## Sample Model structure link for colab:
+https://colab.research.google.com/drive/11cZ2iYHz0OwIpYaCC8lrbZxR6Icu8QeP?usp=sharing
+---
 ## 🚀 Features
 - 🔍 Face detection and recognition
 - 📷 Upload image or extract face from video stream
