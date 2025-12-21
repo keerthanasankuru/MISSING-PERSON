@@ -2,7 +2,7 @@
 
 ## 📌 Overview
 The **Missing Person Identification System** is an AI-powered tool designed to assist in locating missing individuals using facial recognition.  
-The system compares uploaded images or video frames against a stored database and predicts whether the person matches any missing individual records.
+The system compares uploaded images against a stored database and predicts whether the person matches any missing individual records.
 
 This project demonstrates the application of machine learning and computer vision for social good, enabling faster identification and reducing manual search efforts.
 
@@ -45,7 +45,7 @@ This project demonstrates the application of machine learning and computer visio
 
 ## 📈 Future Enhancements
 - Integration with government missing person portals
-- Multi-modal recognition (gait, scars, tattoos)
+- Multi-modal recognition 
 - Mobile app deployment
 - Cloud-based real-time CCTV detection
 
@@ -60,6 +60,3 @@ This system aims to support:
 - Public welfare initiatives
 
 
-
-## 👩‍💻 Author
-Josthna Nomula
